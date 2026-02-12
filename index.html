@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Для тебя ❤️</title>
+<style>
+    body {
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        text-align: center;
+        font-family: Arial, sans-serif;
+        margin-top: 100px;
+        color: white;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 40px;
+        border-radius: 20px;
+        display: inline-block;
+        backdrop-filter: blur(10px);
+    }
+
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: white;
+        color: #ff4b6e;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>💖 С Днём Святого Валентина 💖</h1>
+    <p>Ты делаешь мой мир теплее.</p>
+    <button onclick="showMessage()">Нажми меня</button>
+    <p id="hiddenMessage" style="display:none; margin-top:20px; font-size:20px;">
+        Я тебя люблю ❤️
+    </p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hiddenMessage").style.display = "block";
+}
+</script>
+
+</body>
+</html>
